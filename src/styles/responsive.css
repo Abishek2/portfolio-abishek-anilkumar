@@ -1,0 +1,229 @@
+/* ==========================================================================
+   Responsive & Accessibility System
+   ========================================================================== */
+
+/* Large screens and desktop scaling adjustments */
+@media (max-width: 1400px) {
+  .main-content {
+    max-width: 1000px;
+    padding: 3rem 2rem;
+  }
+}
+
+@media (max-width: 1200px) {
+  /* Push virtual remote to bottom right corner or float in a way it doesn't block content */
+  .virtual-remote {
+    display: none; /* Hide on smaller desktops to preserve main canvas space */
+  }
+  
+  .app-container {
+    flex-direction: column;
+  }
+}
+
+/* Tablet adjustments */
+@media (max-width: 992px) {
+  .hero-headline {
+    font-size: 3rem;
+  }
+  
+  .hero-subheadline {
+    font-size: 1.15rem;
+  }
+
+  .sdk-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .testing-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .skills-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .edu-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .project-showcase {
+    padding: 2rem;
+  }
+}
+
+/* Mobile adjustments */
+@media (max-width: 768px) {
+  body {
+    font-size: 15px;
+  }
+
+  .main-content {
+    padding: 2rem 1rem;
+  }
+
+  section {
+    padding: 3.5rem 0;
+  }
+
+  .section-title {
+    font-size: 2rem;
+  }
+
+  .hero-headline {
+    font-size: 2.25rem;
+    margin-bottom: 1rem;
+  }
+
+  .hero-subheadline {
+    font-size: 1rem;
+    margin-bottom: 2rem;
+  }
+
+  .hero-chips {
+    gap: 0.5rem;
+  }
+
+  .status-chip {
+    padding: 0.4rem 0.8rem;
+    font-size: 0.8rem;
+  }
+
+  .hero-actions {
+    flex-direction: column;
+    gap: 0.75rem;
+    width: 100%;
+  }
+
+  .hero-actions .btn {
+    width: 100%;
+  }
+
+  .project-title {
+    font-size: 1.75rem;
+  }
+
+  .project-actions {
+    flex-direction: column;
+    gap: 0.75rem;
+    width: 100%;
+  }
+
+  .project-actions .btn {
+    width: 100%;
+  }
+
+  .sdk-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .timeline-card {
+    padding: 1.5rem;
+  }
+
+  .timeline-meta {
+    flex-direction: column;
+    gap: 0.25rem;
+  }
+
+  .timeline-role {
+    font-size: 1.25rem;
+  }
+
+  .timeline-company {
+    font-size: 1rem;
+    margin-bottom: 1rem;
+  }
+
+  .hbbtv-panel {
+    width: 100%;
+    padding: 2rem 1.5rem;
+  }
+
+  .hbbtv-title {
+    font-size: 1.5rem;
+  }
+
+  .modal-box {
+    width: 100%;
+    max-height: 90vh;
+  }
+
+  .modal-header {
+    padding: 1.25rem 1.5rem;
+  }
+
+  .modal-body {
+    padding: 1.5rem;
+  }
+
+  .contact-title {
+    font-size: 2rem;
+  }
+
+  .contact-actions {
+    flex-direction: column;
+    gap: 0.75rem;
+    width: 100%;
+  }
+
+  .contact-actions .btn {
+    width: 100%;
+  }
+
+  .hbbtv-teaser {
+    bottom: 1rem;
+    right: 1rem;
+    padding: 0.5rem 1rem;
+  }
+}
+
+/* Screen size adjustments for very small mobiles */
+@media (max-width: 480px) {
+  .hero-headline {
+    font-size: 1.85rem;
+  }
+}
+
+/* ==========================================================================
+   Accessibility & Reduced Motion Supports
+   ========================================================================== */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto !important;
+  }
+  
+  *,
+  *::before,
+  *::after {
+    animation-delay: -1ms !important;
+    animation-duration: 1ms !important;
+    animation-iteration-count: 1 !important;
+    background-attachment: initial !important;
+    scroll-behavior: auto !important;
+    transition-duration: 0s !important;
+    transition-delay: 0s !important;
+  }
+
+  .red-dot-icon {
+    animation: none !important;
+  }
+  
+  .focusable.focused {
+    transform: none !important;
+    transition: none !important;
+  }
+}
+
+/* Screen reader only helper for semantic markup access */
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
